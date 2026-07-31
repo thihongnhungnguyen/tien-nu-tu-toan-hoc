@@ -1,0 +1,5 @@
+---
+title: "Acoustic Anomaly Detection"
+---
+
+Trang này ghi lại project về probabilistic modeling và local structural anomaly detection.

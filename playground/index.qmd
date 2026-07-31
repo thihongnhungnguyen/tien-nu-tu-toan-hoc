@@ -1,0 +1,8 @@
+---
+title: "Mathematical Playground"
+---
+
+## Interactive visualizations
+
+- [3D Manifold](manifold-3d.qmd)
+- [Gaussian Surface](gaussian-surface.qmd)

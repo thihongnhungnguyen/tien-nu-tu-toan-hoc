@@ -1,0 +1,9 @@
+author: "Nhung"
+toc: true
+number-sections: true
+freeze: auto
+
+format:
+  html:
+    code-fold: true
+    code-tools: true

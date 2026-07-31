@@ -1,0 +1,11 @@
+---
+title: "Projects"
+---
+
+## Acoustic anomaly detection
+
+[Open project](acoustic-anomaly.qmd)
+
+## Bayesian geometry
+
+[Open project](bayesian-geometry.qmd)

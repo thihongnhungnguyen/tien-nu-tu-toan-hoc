@@ -1,0 +1,52 @@
+project:
+  type: website
+  output-dir: _site
+
+website:
+  title: "Tiên Nữ Tu Toán Học"
+
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+
+      - href: posts/index.qmd
+        text: Learning Notes
+
+      - href: projects/index.qmd
+        text: Projects
+
+      - href: playground/index.qmd
+        text: Mathematical Playground
+
+      - href: about.qmd
+        text: About
+
+  search: true
+
+  page-footer:
+    left: "© 2026 Tiên Nữ Tu Toán Học"
+    right: "Built with Quarto"
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+
+    css: styles.css
+    toc: true
+    toc-depth: 4
+    number-sections: true
+    code-fold: true
+    code-tools: true
+    code-copy: true
+    smooth-scroll: true
+    html-math-method: mathjax
+
+execute:
+  freeze: auto
+  warning: false
+  message: false
+
+bibliography: references.bib

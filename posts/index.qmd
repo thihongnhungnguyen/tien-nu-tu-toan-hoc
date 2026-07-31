@@ -1,0 +1,13 @@
+---
+title: "Learning Notes"
+listing:
+  contents: "**/index.qmd"
+  sort: "date desc"
+  type: default
+  categories: true
+  sort-ui: true
+  filter-ui: true
+page-layout: full
+---
+
+Follow my learning journey, trace my path, and witness my growth.

@@ -1,0 +1,504 @@
+---
+title: "Tangent space, Hessian và Riemannian geometry"
+description: "Từ gradient đến tangent space: trực giác hình học, sự thay đổi theo điểm và minh họa 3D tương tác."
+date: 2026-07-31
+categories:
+  - Differential Geometry
+  - Manifold
+  - Linear Algebra
+  - Riemannian Geometry
+jupyter: python3
+format:
+  html:
+    toc: true
+    code-fold: true
+    code-tools: true
+---
+
+## 1. Câu hỏi trung tâm
+
+Xét một hypersurface được cho dưới dạng level set
+
+$$
+\mathcal M=\{x\in\mathbb R^n:F(x)=c\}.
+$$
+
+Tại một điểm chính quy $p\in\mathcal M$, nghĩa là $\nabla F(p)\neq 0$, tangent space là
+
+$$
+\boxed{
+T_p\mathcal M
+=
+\left\{v\in\mathbb R^n:\nabla F(p)^\top v=0\right\}.
+}
+$$
+
+Nói chính xác hơn:
+
+> $T_p\mathcal M$ là không gian vector của tất cả các **vận tốc tức thời** của những đường cong nằm trên manifold và đi qua $p$.
+
+Nếu $\gamma(t)\subset\mathcal M$ và $\gamma(0)=p$, thì
+
+$$
+F(\gamma(t))=c.
+$$
+
+Lấy đạo hàm theo $t$ tại $t=0$:
+
+$$
+\frac{d}{dt}F(\gamma(t))\bigg|_{t=0}
+=
+\nabla F(p)^\top\gamma'(0)
+=0.
+$$
+
+Do đó mọi tangent vector $v=\gamma'(0)$ đều vuông góc với gradient.
+
+::: {.callout-important}
+## Một chỉnh sửa quan trọng về cách diễn đạt
+
+Không nên nói tangent space là “tổng hợp các vector **gốc tại** $p$” theo nghĩa đại số thông thường. Chính xác hơn, các vector thuộc $T_p\mathcal M$ được **gắn tại điểm $p$**. Hai vector có cùng tọa độ nhưng gắn tại hai điểm khác nhau thuộc hai tangent space khác nhau.
+:::
+
+## 2. Gradient, tangent plane và directional derivative
+
+Gradient
+
+$$
+\nabla F(p)
+$$
+
+là normal vector của level set tại $p$. Với một hướng $v$, directional derivative là
+
+$$
+D_vF(p)=\nabla F(p)^\top v.
+$$
+
+- Nếu $v\in T_p\mathcal M$, thì $D_vF(p)=0$: đi theo $v$ không làm thay đổi $F$ ở **bậc nhất**, nên ta vẫn nằm trên cùng level set tại thời điểm tức thời.
+- Nếu $v$ có thành phần theo gradient, thì $D_vF(p)\neq0$: ta rời khỏi level set.
+
+Vì vậy, tangent vector **không phải** là “hướng function thay đổi khi đổi góc nhìn/dimension”. Nó là:
+
+> hướng mà ta có thể di chuyển cục bộ trên manifold trong khi giá trị ràng buộc $F=c$ không đổi ở bậc nhất.
+
+“Đổi góc nhìn” thường chỉ là đổi hệ tọa độ hoặc phép chiếu; tangent space là một đối tượng hình học nội tại, không phụ thuộc vào cách ta xoay camera.
+
+## 3. Khi điểm $p$ thay đổi thì điều gì thay đổi?
+
+Khi $p$ di chuyển dọc theo manifold,
+
+$$
+p\longmapsto \nabla F(p)
+$$
+
+có thể thay đổi cả hướng lẫn độ dài.
+
+- **Hướng của gradient thay đổi** $\Rightarrow$ normal direction thay đổi $\Rightarrow$ tangent space xoay orientation.
+- **Độ dài gradient thay đổi** nhưng hướng giữ nguyên $\Rightarrow$ cùng một tangent space, vì điều kiện vuông góc chỉ phụ thuộc vào hướng normal.
+
+Cụ thể, nếu
+
+$$
+\nabla F(q)=a\,\nabla F(p),\qquad a\neq0,
+$$
+
+thì
+
+$$
+T_q\mathcal M
+=
+\{v:\nabla F(q)^\top v=0\}
+$$
+
+có cùng orientation với $T_p\mathcal M$, dù hai tangent space vẫn được gắn tại hai base point khác nhau.
+
+Các basis vector của tangent space cũng có thể thay đổi khi $p$ thay đổi. Tuy nhiên basis **không duy nhất**: quay một orthonormal basis bên trong cùng tangent plane vẫn biểu diễn đúng cùng một tangent space.
+
+## 4. Hessian liên quan như thế nào?
+
+Hessian là Jacobian của gradient:
+
+$$
+H_F(p)=\nabla^2F(p).
+$$
+
+Với một displacement nhỏ $\delta p$,
+
+$$
+\nabla F(p+\delta p)
+\approx
+\nabla F(p)+H_F(p)\,\delta p.
+$$
+
+Do đó Hessian mô tả gradient thay đổi nhanh như thế nào khi ta di chuyển khỏi $p$. Vì gradient quyết định normal direction nên Hessian gián tiếp mô tả tangent space xoay như thế nào.
+
+Nếu $v\in T_p\mathcal M$ là unit tangent vector, normal curvature của implicit hypersurface theo hướng $v$ có dạng
+
+$$
+\kappa_n(v)
+=
+-\frac{v^\top H_F(p)v}{\|\nabla F(p)\|},
+$$
+
+với dấu phụ thuộc vào quy ước chọn normal.
+
+Chuỗi liên hệ là
+
+$$
+\boxed{
+H_F
+\longrightarrow
+\text{thay đổi của gradient}
+\longrightarrow
+\text{thay đổi của normal}
+\longrightarrow
+\text{xoay của tangent space}
+\longrightarrow
+\text{curvature}.
+}
+$$
+
+::: {.callout-note}
+## Hessian không phải Riemann curvature
+
+Hessian của một scalar function mô tả biến thiên bậc hai của function đó. Riemann curvature tensor mô tả intrinsic curvature của một Riemannian manifold. Trong một số construction, Hessian được dùng để tạo metric hoặc xấp xỉ local geometry, nhưng hai khái niệm không đồng nhất.
+:::
+
+## 5. Liên hệ với Riemannian geometry
+
+Một smooth manifold chỉ cung cấp tangent space $T_p\mathcal M$ tại mỗi điểm. Để đo độ dài và góc của tangent vectors, ta cần một inner product thay đổi trơn theo $p$:
+
+$$
+g_p:T_p\mathcal M\times T_p\mathcal M\rightarrow\mathbb R.
+$$
+
+Cặp
+
+$$
+(\mathcal M,g)
+$$
+
+được gọi là một Riemannian manifold.
+
+Trong tọa độ địa phương, metric được biểu diễn bằng ma trận dương xác định $G(p)$:
+
+$$
+\|v\|_{g,p}^2=v^\top G(p)v,
+\qquad
+\langle u,v\rangle_{g,p}=u^\top G(p)v.
+$$
+
+Do tangent spaces tại các điểm khác nhau là các vector spaces khác nhau, không thể trừ trực tiếp $v_p\in T_p\mathcal M$ với $v_q\in T_q\mathcal M$. Riemannian geometry cung cấp thêm các công cụ như:
+
+- connection và covariant derivative;
+- parallel transport để so sánh vectors ở các điểm khác nhau;
+- geodesics;
+- intrinsic curvature;
+- Riemannian volume.
+
+## 6. Minh họa 3D tương tác: điểm, gradient, tangent plane và basis
+
+Trong minh họa dưới đây, manifold là unit sphere
+
+$$
+F(x,y,z)=x^2+y^2+z^2-1=0.
+$$
+
+Gradient tại $p=(x,y,z)$ là
+
+$$
+\nabla F(p)=2p.
+$$
+
+Vì vậy normal đổi hướng khi $p$ di chuyển quanh sphere, kéo theo tangent plane cũng xoay. Dùng nút **Play** hoặc slider để di chuyển $p$ theo một đường trên sphere.
+
+```{python}
+#| echo: true
+#| warning: false
+
+import numpy as np
+import plotly.graph_objects as go
+
+# ---------- Surface ----------
+u = np.linspace(0, 2 * np.pi, 90)
+v = np.linspace(0, np.pi, 55)
+U, V = np.meshgrid(u, v)
+X = np.cos(U) * np.sin(V)
+Y = np.sin(U) * np.sin(V)
+Z = np.cos(V)
+
+surface = go.Surface(
+    x=X, y=Y, z=Z,
+    opacity=0.46,
+    showscale=False,
+    colorscale="Blues",
+    name="Manifold M"
+)
+
+
+def tangent_basis_on_sphere(p):
+    """Return unit normal n and an orthonormal basis e1,e2 of T_p S^2."""
+    p = np.asarray(p, dtype=float)
+    n = p / np.linalg.norm(p)
+
+    # Pick a reference axis not parallel to n.
+    ref = np.array([0.0, 0.0, 1.0])
+    if abs(np.dot(n, ref)) > 0.92:
+        ref = np.array([1.0, 0.0, 0.0])
+
+    e1 = np.cross(ref, n)
+    e1 /= np.linalg.norm(e1)
+    e2 = np.cross(n, e1)
+    e2 /= np.linalg.norm(e2)
+    return n, e1, e2
+
+
+def line_trace(p, direction, scale, name, color, width=7):
+    p = np.asarray(p)
+    q = p + scale * np.asarray(direction)
+    return go.Scatter3d(
+        x=[p[0], q[0]], y=[p[1], q[1]], z=[p[2], q[2]],
+        mode="lines+markers",
+        line=dict(color=color, width=width),
+        marker=dict(size=[4, 3], color=color),
+        name=name,
+        hovertemplate=name + "<extra></extra>"
+    )
+
+
+def tangent_patch(p, e1, e2, half_width=0.34):
+    a = np.linspace(-half_width, half_width, 9)
+    b = np.linspace(-half_width, half_width, 9)
+    A, B = np.meshgrid(a, b)
+    P = (
+        np.asarray(p)[None, None, :]
+        + A[..., None] * e1[None, None, :]
+        + B[..., None] * e2[None, None, :]
+    )
+    return go.Surface(
+        x=P[:, :, 0], y=P[:, :, 1], z=P[:, :, 2],
+        opacity=0.60,
+        showscale=False,
+        colorscale=[[0, "orange"], [1, "orange"]],
+        name="Tangent plane",
+        hoverinfo="skip"
+    )
+
+
+def point_trace(p):
+    return go.Scatter3d(
+        x=[p[0]], y=[p[1]], z=[p[2]],
+        mode="markers+text",
+        marker=dict(size=7, color="black"),
+        text=["p"], textposition="top center",
+        name="Base point p",
+        hovertemplate=(
+            "p=(%{x:.3f}, %{y:.3f}, %{z:.3f})"
+            "<extra></extra>"
+        )
+    )
+
+
+# A closed path that avoids the poles, making the tangent basis visually stable.
+t_values = np.linspace(0, 2 * np.pi, 49)
+path = np.column_stack([
+    np.cos(t_values) * np.cos(0.35 * np.sin(t_values)),
+    np.sin(t_values) * np.cos(0.35 * np.sin(t_values)),
+    np.sin(0.35 * np.sin(t_values))
+])
+
+path_trace = go.Scatter3d(
+    x=path[:, 0], y=path[:, 1], z=path[:, 2],
+    mode="lines",
+    line=dict(color="black", width=3, dash="dash"),
+    name="Path of p",
+    hoverinfo="skip"
+)
+
+
+def local_geometry_traces(p):
+    n, e1, e2 = tangent_basis_on_sphere(p)
+    grad = 2.0 * np.asarray(p)  # grad F(p)
+    return [
+        tangent_patch(p, e1, e2),
+        point_trace(p),
+        line_trace(p, grad / np.linalg.norm(grad), 0.52,
+                   "Gradient / normal", "crimson"),
+        line_trace(p, e1, 0.42, "Tangent basis e1", "green"),
+        line_trace(p, e2, 0.42, "Tangent basis e2", "purple"),
+    ]
+
+initial = local_geometry_traces(path[0])
+fig = go.Figure(data=[surface, path_trace] + initial)
+
+frames = []
+for i, p in enumerate(path):
+    frames.append(
+        go.Frame(
+            name=str(i),
+            data=local_geometry_traces(p),
+            traces=[2, 3, 4, 5, 6],
+            layout=go.Layout(
+                title=(
+                    "Tangent space thay đổi theo p — "
+                    f"frame {i + 1}/{len(path)}"
+                )
+            )
+        )
+    )
+fig.frames = frames
+
+steps = [
+    dict(
+        method="animate",
+        args=[
+            [str(i)],
+            dict(
+                mode="immediate",
+                frame=dict(duration=0, redraw=True),
+                transition=dict(duration=0)
+            )
+        ],
+        label=str(i)
+    )
+    for i in range(len(path))
+]
+
+fig.update_layout(
+    title="Tangent space thay đổi theo base point p",
+    width=900,
+    height=700,
+    scene=dict(
+        xaxis_title="x",
+        yaxis_title="y",
+        zaxis_title="z",
+        aspectmode="data",
+        xaxis=dict(range=[-1.5, 1.5]),
+        yaxis=dict(range=[-1.5, 1.5]),
+        zaxis=dict(range=[-1.5, 1.5]),
+        camera=dict(eye=dict(x=1.45, y=1.45, z=1.15))
+    ),
+    sliders=[dict(
+        active=0,
+        currentvalue=dict(prefix="Vị trí p: "),
+        pad=dict(t=40),
+        steps=steps
+    )],
+    updatemenus=[dict(
+        type="buttons",
+        direction="left",
+        x=0.02,
+        y=1.08,
+        showactive=False,
+        buttons=[
+            dict(
+                label="▶ Play",
+                method="animate",
+                args=[
+                    None,
+                    dict(
+                        frame=dict(duration=180, redraw=True),
+                        transition=dict(duration=0),
+                        fromcurrent=True,
+                        mode="immediate"
+                    )
+                ]
+            ),
+            dict(
+                label="⏸ Pause",
+                method="animate",
+                args=[
+                    [None],
+                    dict(
+                        frame=dict(duration=0, redraw=False),
+                        transition=dict(duration=0),
+                        mode="immediate"
+                    )
+                ]
+            )
+        ]
+    )],
+    legend=dict(x=0.73, y=0.98)
+)
+
+fig.show()
+```
+
+### Cách đọc hình
+
+- **Điểm đen**: base point $p$.
+- **Vector đỏ**: gradient $\nabla F(p)$, đồng thời là normal direction.
+- **Mặt phẳng cam**: affine tangent plane $p+T_p\mathcal M$ dùng để minh họa.
+- **Vector xanh và tím**: một orthonormal basis được chọn cho $T_p\mathcal M$.
+- Khi $p$ di chuyển, normal quay và tangent plane cũng quay.
+- Hai basis vectors thay đổi theo cách code lựa chọn basis; một lựa chọn basis khác vẫn có thể biểu diễn cùng tangent plane.
+
+::: {.callout-warning}
+## Tangent space và tangent plane
+
+$T_p\mathcal M$ là một vector space nên về mặt đại số nó có origin tại vector $0$. Trong hình, ta dịch nó đến $p$ để dễ nhìn. Đối tượng màu cam thực chất là affine tangent plane
+
+$$
+p+T_p\mathcal M.
+$$
+:::
+
+## 7. Minh họa Hessian bằng local Taylor approximation
+
+Trên sphere,
+
+$$
+F(x,y,z)=x^2+y^2+z^2-1,
+\qquad
+H_F=2I.
+$$
+
+Hessian không đổi, nhưng $H_F\,\delta p=2\delta p$ làm gradient thay đổi theo displacement. Vì $\nabla F(p)=2p$, khi $p$ quay quanh sphere thì gradient quay cùng $p$.
+
+Với một tangent displacement nhỏ $v\in T_p\mathcal M$,
+
+$$
+F(p+\varepsilon v)
+=
+F(p)
++
+\varepsilon\nabla F(p)^\top v
++
+\frac{\varepsilon^2}{2}v^\top H_F(p)v
++O(\varepsilon^3).
+$$
+
+Vì $v$ là tangent,
+
+$$
+\nabla F(p)^\top v=0,
+$$
+
+nên thay đổi bậc nhất biến mất. Tuy nhiên term bậc hai thường không bằng 0:
+
+$$
+F(p+\varepsilon v)-F(p)
+\approx
+\frac{\varepsilon^2}{2}v^\top H_F(p)v.
+$$
+
+Điều này giải thích tại sao đi theo một đường thẳng trong tangent plane chỉ bám manifold ở bậc nhất; sau một khoảng hữu hạn, đường thẳng rời khỏi surface do curvature.
+
+## 8. Tóm tắt những điều cần nhớ
+
+1. Tangent vector là vận tốc của một curve nằm trên manifold.
+2. Với level set $F=c$, tangent vectors thỏa $\nabla F(p)^\top v=0$.
+3. Gradient là normal; tangent space là orthogonal complement của gradient.
+4. Khi hướng gradient thay đổi theo $p$, orientation của tangent space thay đổi.
+5. Chỉ thay đổi độ dài gradient không nhất thiết làm orientation tangent space thay đổi.
+6. Basis của tangent space không duy nhất.
+7. Hessian mô tả biến thiên của gradient và liên hệ với local curvature.
+8. Riemannian metric đặt một inner product trên mỗi tangent space để đo độ dài, góc và xây dựng geodesic.
+9. Tangent directions không phải “các dimension nhìn function từ góc khác nhau”; chúng là các feasible local directions giữ ràng buộc không đổi ở bậc nhất.
+
+## 9. Câu hỏi mở tiếp theo
+
+- Làm thế nào estimate $T_p\mathcal M$ từ point cloud bằng local PCA/SVD?
+- Làm thế nào lượng hóa uncertainty của tangent space?
+- Có thể đặt một posterior distribution trên normal, metric hoặc curvature field không?
+- Làm thế nào dùng uncertainty của local geometry để chọn điểm quan sát tiếp theo?

@@ -1,0 +1,32 @@
+{
+  "about.qmd": {
+    "about.html": "02dd7aad"
+  },
+  "index.qmd": {
+    "index.html": "f2c865c4"
+  },
+  "playground/gaussian-surface.qmd": {
+    "gaussian-surface.html": "67bd27d0"
+  },
+  "playground/index.qmd": {
+    "index.html": "4be191f0"
+  },
+  "playground/manifold-3d.qmd": {
+    "manifold-3d.html": "1037e354"
+  },
+  "posts/2026-07-31-tangent-space/index.qmd": {
+    "index.html": "93bba550"
+  },
+  "posts/index.qmd": {
+    "index.html": "56cbc5b2"
+  },
+  "projects/acoustic-anomaly.qmd": {
+    "acoustic-anomaly.html": "d6fa1933"
+  },
+  "projects/bayesian-geometry.qmd": {
+    "bayesian-geometry.html": "2975e6e6"
+  },
+  "projects/index.qmd": {
+    "index.html": "24cbb833"
+  }
+}

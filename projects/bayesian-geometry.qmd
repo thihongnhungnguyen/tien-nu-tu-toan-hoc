@@ -1,0 +1,5 @@
+---
+title: "Bayesian Geometry"
+---
+
+Trang này ghi lại quá trình tìm hiểu generalized Bayesian inference và differential geometry.
