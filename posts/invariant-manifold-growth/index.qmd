@@ -1,0 +1,394 @@
+---
+title: "Can a Manifold Emerge from Local Invariance? A Research Note"
+author: "Thi Hong Nhung Nguyen"
+date: today
+categories:
+  - Mathematics
+  - Machine Learning
+  - Differential Geometry
+  - Research Notes
+image: cover.png
+toc: true
+toc-depth: 3
+format:
+  html:
+    code-fold: false
+---
+
+# Motivation
+
+Modern machine learning assumes that high-dimensional observations often lie near a low-dimensional smooth manifold.
+
+This idea, commonly known as the **manifold hypothesis**, has motivated a large family of dimensionality reduction algorithms such as PCA, Isomap, LLE, UMAP, diffusion maps and modern representation learning.
+
+Most existing approaches begin with the assumption that such a manifold already exists and attempt to estimate it.
+
+This raises an interesting question.
+
+> Instead of fitting a manifold, could a manifold *emerge* from a set of local invariant rules?
+
+This note explores this question from a geometric viewpoint.
+
+---
+
+# Existing Perspective
+
+Suppose
+
+$$
+x_i\in\mathbb R^D.
+$$
+
+Most manifold learning methods assume
+
+$$
+x_i=f(z_i)+\epsilon_i,
+$$
+
+where
+
+$$
+z_i\in\mathbb R^d,\qquad d\ll D.
+$$
+
+The objective is then to estimate either
+
+- the embedding,
+- the latent coordinates,
+- or the manifold itself.
+
+Examples include
+
+- PCA
+- Isomap
+- LLE
+- Diffusion Maps
+- UMAP
+
+The manifold is therefore **the starting assumption**.
+
+---
+
+# An Alternative View
+
+Instead of assuming the manifold,
+
+suppose there exists an unknown set of **local invariance conditions**
+
+$$
+C_1(x),\,
+C_2(x),\,
+\dots,\,
+C_m(x).
+$$
+
+These may represent
+
+- geometric constraints,
+- local symmetry,
+- conservation properties,
+- physical laws,
+- statistical regularity,
+- or domain-specific invariants.
+
+Rather than searching for a global surface,
+
+we only ask whether a point satisfies
+
+$$
+C(x)\approx0.
+$$
+
+---
+
+# Local Compatibility
+
+Define an invariant score
+
+$$
+S_{\mathrm{inv}}(x)
+=
+\sum_i
+w_i
+\rho(C_i(x)).
+$$
+
+Small values indicate stronger compatibility with the unknown invariant structure.
+
+However,
+
+this alone is insufficient.
+
+Random isolated points may also satisfy these conditions.
+
+---
+
+# Local Geometry
+
+Each accepted point estimates a local tangent space
+
+$$
+T_x\mathcal M.
+$$
+
+Using local PCA,
+
+the tangent residual can be estimated as
+
+$$
+R_{\mathrm{tan}}
+=
+\frac{
+\sum_{i>d}\lambda_i
+}{
+\sum_i\lambda_i
+}.
+$$
+
+Neighbouring tangent spaces should also vary smoothly.
+
+For neighbouring points,
+
+the principal angle
+
+$$
+d_T
+=
+\|\sin\Theta(T_i,T_j)\|
+$$
+
+should remain small.
+
+---
+
+# A Growing Manifold
+
+Suppose we begin with a small collection of highly confident seed points.
+
+Instead of fitting a global manifold,
+
+we iteratively expand the accepted region.
+
+Each candidate point is tested using
+
+- invariant compatibility,
+- tangent consistency,
+- neighbourhood connectivity.
+
+The algorithm resembles
+
+```
+Accepted Seeds
+
+↓
+
+Find neighbours
+
+↓
+
+Check invariant conditions
+
+↓
+
+Check tangent consistency
+
+↓
+
+Accept / Reject
+
+↓
+
+Expand frontier
+
+↓
+
+Repeat
+```
+
+The manifold is therefore **constructed rather than assumed**.
+
+---
+
+# Boundary as an Emergent Object
+
+Instead of estimating only the manifold,
+
+the algorithm naturally partitions space into
+
+$$
+\boxed{
+\text{Invariant Core}
+\rightarrow
+\text{Transition Region}
+\rightarrow
+\text{Outside Region}
+}
+$$
+
+The boundary is not predefined.
+
+It emerges during the propagation process.
+
+---
+
+# Differential Geometry Interpretation
+
+Suppose
+
+$$
+\mathcal M
+=
+\{x:C(x)=0\}.
+$$
+
+Then
+
+the tangent space satisfies
+
+$$
+T_x\mathcal M
+=
+\ker J_C(x),
+$$
+
+where
+
+$$
+J_C
+=
+\frac{\partial C}{\partial x}.
+$$
+
+The normal space is
+
+$$
+N_x\mathcal M
+=
+\operatorname{span}
+(
+\nabla C_1,
+\dots,
+\nabla C_m
+).
+$$
+
+This provides a geometric interpretation:
+
+- tangent directions preserve invariance,
+- normal directions leave the invariant manifold.
+
+---
+
+# Why This Might Be Interesting
+
+Many existing manifold learning algorithms focus on
+
+> estimating an existing manifold.
+
+This note suggests a different perspective.
+
+Perhaps the manifold is not a primitive object.
+
+Instead,
+
+it may emerge from
+
+- local invariance,
+- local smoothness,
+- neighbourhood connectivity.
+
+If this viewpoint is correct,
+
+manifold discovery becomes a process of **constraint propagation** rather than global optimization.
+
+---
+
+# Related Literature
+
+This idea is related to, but different from, several existing research directions.
+
+## Manifold Learning
+
+- Tenenbaum, de Silva & Langford (2000). *A Global Geometric Framework for Nonlinear Dimensionality Reduction.*
+- Roweis & Saul (2000). *Locally Linear Embedding.*
+- Coifman & Lafon (2006). *Diffusion Maps.*
+- McInnes, Healy & Melville (2018). *UMAP.*
+
+These methods assume the existence of a manifold and estimate its geometry.
+
+---
+
+## Density Ridge Estimation
+
+Genovese et al. (2014)
+
+showed that density ridges estimated from kernel density estimation can consistently recover hidden manifolds under suitable assumptions.
+
+More recently,
+
+Qiao & Polonik (2025)
+
+developed ridge estimation algorithms with convergence guarantees.
+
+These methods infer geometric structures from density rather than invariant constraints.
+
+---
+
+## Invariant Representation Learning
+
+Recent work has also explored learning latent representations that preserve invariance under data augmentation.
+
+For example,
+
+Wang (2022)
+
+proposed Augmentation Invariant Manifold Learning.
+
+The emphasis, however,
+
+is on learning invariant embeddings rather than growing manifolds from local acceptance rules.
+
+---
+
+# Open Questions
+
+Several questions remain open.
+
+- Can local invariance uniquely determine a smooth manifold?
+
+- Under what assumptions does accept–reject propagation converge?
+
+- Can the recovered boundary be shown to be consistent?
+
+- Can the method recover manifolds with varying intrinsic dimension?
+
+- How robust is the procedure under noisy observations?
+
+These questions may provide an interesting bridge between
+
+- differential geometry,
+- topology,
+- manifold learning,
+- and statistical inference.
+
+---
+
+# References
+
+::: {.references}
+
+Coifman, R. R., & Lafon, S. (2006). Diffusion Maps.
+
+Genovese, C. et al. (2014). Nonparametric Ridge Estimation.
+
+McInnes, L., Healy, J., & Melville, J. (2018). UMAP.
+
+Qiao, W., & Polonik, W. (2025). Algorithms for Ridge Estimation with Convergence Guarantees.
+
+Roweis, S., & Saul, L. (2000). Locally Linear Embedding.
+
+Tenenbaum, J., de Silva, V., & Langford, J. (2000). A Global Geometric Framework for Nonlinear Dimensionality Reduction.
+
+Wang, Z. (2022). Augmentation Invariant Manifold Learning.
+
+:::
