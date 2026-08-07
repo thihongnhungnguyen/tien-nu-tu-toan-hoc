@@ -1,0 +1,18 @@
+# Python environments
+.venv/
+venv/
+Lib/
+DLLs/
+Scripts/
+include/
+libs/
+tcl/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Quarto generated files
+.quarto/
+_site/
