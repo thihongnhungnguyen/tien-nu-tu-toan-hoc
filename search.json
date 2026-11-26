@@ -32,28 +32,21 @@
     "href": "posts/index.html",
     "title": "Learning Notes",
     "section": "",
-    "text": "Follow my learning journey, trace my path, and witness my growth.\n\n\n\n\n\n\n\n\n   \n     \n     \n       Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nCan a Manifold Emerge from Local Invariance? A Research Note\n\n\n\n\n\n\nMathematics\n\n\nMachine Learning\n\n\nDifferential Geometry\n\n\nResearch Notes\n\n\n\n\n\n\n\n\n\nAug 7, 2026\n\n\nThi Hong Nhung Nguyen\n\n\n\n\n\n\n\n\n\n\n\n\nTangent space, Hessian và Riemannian geometry\n\n\n\n\n\n\nDifferential Geometry\n\n\nManifold\n\n\nLinear Algebra\n\n\nRiemannian Geometry\n\n\n\nTừ gradient đến tangent space: trực giác hình học, sự thay đổi theo điểm và minh họa 3D tương tác.\n\n\n\n\n\nJul 31, 2026\n\n\nNhung\n\n\n\n\n\n\nNo matching items"
+    "text": "Follow my learning journey, trace my path, and witness my growth.\n\n\n\n\n\n\n\n\n   \n     \n     \n       Order By\n       Default\n         \n          Title\n        \n         \n          Date - Oldest\n        \n         \n          Date - Newest\n        \n         \n          Author\n        \n     \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nQuantum Error Correction from First Principles: Shor’s Nine-Qubit Code\n\n\n\n\n\n\nQuantum Computing\n\n\nQuantum Error Correction\n\n\nLinear Algebra\n\n\nPython\n\n\n\nA linear-algebra and statistical-inference perspective on syndrome extraction, decoding, and quantum recovery.\n\n\n\n\n\nNov 26, 2026\n\n\nNhung Nguyen\n\n\n\n\n\n\nNo matching items"
   },
   {
-    "objectID": "playground/manifold-3d.html",
-    "href": "playground/manifold-3d.html",
-    "title": "3D Manifold Playground",
+    "objectID": "playground/index.html",
+    "href": "playground/index.html",
+    "title": "Mathematical Playground",
     "section": "",
-    "text": "Code\nimport numpy as np\nimport plotly.graph_objects as go\n\nx = np.linspace(-3, 3, 100)\ny = np.linspace(-3, 3, 100)\n\nX, Y = np.meshgrid(x, y)\nZ = np.sin(np.sqrt(X**2 + Y**2))\n\nfig = go.Figure(\n    go.Surface(x=X, y=Y, z=Z)\n)\n\nfig.update_layout(\n    scene_aspectmode=\"data\"\n)\n\nfig.show()"
+    "text": "3D Manifold\nGaussian Surface"
   },
   {
-    "objectID": "playground/gaussian-surface.html",
-    "href": "playground/gaussian-surface.html",
-    "title": "",
+    "objectID": "playground/index.html#interactive-visualizations",
+    "href": "playground/index.html#interactive-visualizations",
+    "title": "Mathematical Playground",
     "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "About",
-    "section": "",
-    "text": "About this site"
+    "text": "3D Manifold\nGaussian Surface"
   },
   {
     "objectID": "index.html",
@@ -119,116 +112,116 @@
     "text": "Reproduce the tangent-space interaction in MATLAB\n\nThe browser interaction is the primary homepage demonstration. The full MATLAB implementation is provided separately so that the homepage remains focused and easy to read."
   },
   {
-    "objectID": "playground/index.html",
-    "href": "playground/index.html",
-    "title": "Mathematical Playground",
+    "objectID": "about.html",
+    "href": "about.html",
+    "title": "About",
     "section": "",
-    "text": "3D Manifold\nGaussian Surface"
+    "text": "About this site"
   },
   {
-    "objectID": "playground/index.html#interactive-visualizations",
-    "href": "playground/index.html#interactive-visualizations",
-    "title": "Mathematical Playground",
+    "objectID": "playground/gaussian-surface.html",
+    "href": "playground/gaussian-surface.html",
+    "title": "",
     "section": "",
-    "text": "3D Manifold\nGaussian Surface"
+    "text": "Code"
   },
   {
-    "objectID": "posts/2026-07-31-tangent-space/index.html",
-    "href": "posts/2026-07-31-tangent-space/index.html",
-    "title": "Tangent space, Hessian và Riemannian geometry",
+    "objectID": "playground/manifold-3d.html",
+    "href": "playground/manifold-3d.html",
+    "title": "3D Manifold Playground",
     "section": "",
-    "text": "Xét một hypersurface được cho dưới dạng level set\n\\[\n\\mathcal M=\\{x\\in\\mathbb R^n:F(x)=c\\}.\n\\]\nTại một điểm chính quy \\(p\\in\\mathcal M\\), nghĩa là \\(\\nabla F(p)\\neq 0\\), tangent space là\n\\[\n\\boxed{\nT_p\\mathcal M\n=\n\\left\\{v\\in\\mathbb R^n:\\nabla F(p)^\\top v=0\\right\\}.\n}\n\\]\nNói chính xác hơn:\n\n\\(T_p\\mathcal M\\) là không gian vector của tất cả các vận tốc tức thời của những đường cong nằm trên manifold và đi qua \\(p\\).\n\nNếu \\(\\gamma(t)\\subset\\mathcal M\\) và \\(\\gamma(0)=p\\), thì\n\\[\nF(\\gamma(t))=c.\n\\]\nLấy đạo hàm theo \\(t\\) tại \\(t=0\\):\n\\[\n\\frac{d}{dt}F(\\gamma(t))\\bigg|_{t=0}\n=\n\\nabla F(p)^\\top\\gamma'(0)\n=0.\n\\]\nDo đó mọi tangent vector \\(v=\\gamma'(0)\\) đều vuông góc với gradient.\n\n\n\n\n\n\nMột chỉnh sửa quan trọng về cách diễn đạt\n\n\n\nKhông nên nói tangent space là “tổng hợp các vector gốc tại \\(p\\)” theo nghĩa đại số thông thường. Chính xác hơn, các vector thuộc \\(T_p\\mathcal M\\) được gắn tại điểm \\(p\\). Hai vector có cùng tọa độ nhưng gắn tại hai điểm khác nhau thuộc hai tangent space khác nhau."
+    "text": "Code\nimport numpy as np\nimport plotly.graph_objects as go\n\nx = np.linspace(-3, 3, 100)\ny = np.linspace(-3, 3, 100)\n\nX, Y = np.meshgrid(x, y)\nZ = np.sin(np.sqrt(X**2 + Y**2))\n\nfig = go.Figure(\n    go.Surface(x=X, y=Y, z=Z)\n)\n\nfig.update_layout(\n    scene_aspectmode=\"data\"\n)\n\nfig.show()"
   },
   {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#câu-hỏi-trung-tâm",
-    "href": "posts/2026-07-31-tangent-space/index.html#câu-hỏi-trung-tâm",
-    "title": "Tangent space, Hessian và Riemannian geometry",
+    "objectID": "posts/shor-code-syndrome-extraction/index.html",
+    "href": "posts/shor-code-syndrome-extraction/index.html",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
     "section": "",
-    "text": "Xét một hypersurface được cho dưới dạng level set\n\\[\n\\mathcal M=\\{x\\in\\mathbb R^n:F(x)=c\\}.\n\\]\nTại một điểm chính quy \\(p\\in\\mathcal M\\), nghĩa là \\(\\nabla F(p)\\neq 0\\), tangent space là\n\\[\n\\boxed{\nT_p\\mathcal M\n=\n\\left\\{v\\in\\mathbb R^n:\\nabla F(p)^\\top v=0\\right\\}.\n}\n\\]\nNói chính xác hơn:\n\n\\(T_p\\mathcal M\\) là không gian vector của tất cả các vận tốc tức thời của những đường cong nằm trên manifold và đi qua \\(p\\).\n\nNếu \\(\\gamma(t)\\subset\\mathcal M\\) và \\(\\gamma(0)=p\\), thì\n\\[\nF(\\gamma(t))=c.\n\\]\nLấy đạo hàm theo \\(t\\) tại \\(t=0\\):\n\\[\n\\frac{d}{dt}F(\\gamma(t))\\bigg|_{t=0}\n=\n\\nabla F(p)^\\top\\gamma'(0)\n=0.\n\\]\nDo đó mọi tangent vector \\(v=\\gamma'(0)\\) đều vuông góc với gradient.\n\n\n\n\n\n\nMột chỉnh sửa quan trọng về cách diễn đạt\n\n\n\nKhông nên nói tangent space là “tổng hợp các vector gốc tại \\(p\\)” theo nghĩa đại số thông thường. Chính xác hơn, các vector thuộc \\(T_p\\mathcal M\\) được gắn tại điểm \\(p\\). Hai vector có cùng tọa độ nhưng gắn tại hai điểm khác nhau thuộc hai tangent space khác nhau."
+    "text": "How can we detect an error in a quantum state without measuring the information we are trying to protect? In this tutorial, I explore Shor’s nine-qubit code through linear algebra, with a particular interest in the relationship between coding subspaces, indirect measurements, and statistical inference. We implement ideal syndrome extraction from scratch in NumPy before examining its ancilla-based realization.\nThis is an educational reproduction of established quantum error correction principles, not a claim of a novel protocol."
   },
   {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#gradient-tangent-plane-và-directional-derivative",
-    "href": "posts/2026-07-31-tangent-space/index.html#gradient-tangent-plane-và-directional-derivative",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "2 2. Gradient, tangent plane và directional derivative",
-    "text": "2 2. Gradient, tangent plane và directional derivative\nGradient\n\\[\n\\nabla F(p)\n\\]\nlà normal vector của level set tại \\(p\\). Với một hướng \\(v\\), directional derivative là\n\\[\nD_vF(p)=\\nabla F(p)^\\top v.\n\\]\n\nNếu \\(v\\in T_p\\mathcal M\\), thì \\(D_vF(p)=0\\): đi theo \\(v\\) không làm thay đổi \\(F\\) ở bậc nhất, nên ta vẫn nằm trên cùng level set tại thời điểm tức thời.\nNếu \\(v\\) có thành phần theo gradient, thì \\(D_vF(p)\\neq0\\): ta rời khỏi level set.\n\nVì vậy, tangent vector không phải là “hướng function thay đổi khi đổi góc nhìn/dimension”. Nó là:\n\nhướng mà ta có thể di chuyển cục bộ trên manifold trong khi giá trị ràng buộc \\(F=c\\) không đổi ở bậc nhất.\n\n“Đổi góc nhìn” thường chỉ là đổi hệ tọa độ hoặc phép chiếu; tangent space là một đối tượng hình học nội tại, không phụ thuộc vào cách ta xoay camera."
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#khi-điểm-p-thay-đổi-thì-điều-gì-thay-đổi",
-    "href": "posts/2026-07-31-tangent-space/index.html#khi-điểm-p-thay-đổi-thì-điều-gì-thay-đổi",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "3 3. Khi điểm \\(p\\) thay đổi thì điều gì thay đổi?",
-    "text": "3 3. Khi điểm \\(p\\) thay đổi thì điều gì thay đổi?\nKhi \\(p\\) di chuyển dọc theo manifold,\n\\[\np\\longmapsto \\nabla F(p)\n\\]\ncó thể thay đổi cả hướng lẫn độ dài.\n\nHướng của gradient thay đổi \\(\\Rightarrow\\) normal direction thay đổi \\(\\Rightarrow\\) tangent space xoay orientation.\nĐộ dài gradient thay đổi nhưng hướng giữ nguyên \\(\\Rightarrow\\) cùng một tangent space, vì điều kiện vuông góc chỉ phụ thuộc vào hướng normal.\n\nCụ thể, nếu\n\\[\n\\nabla F(q)=a\\,\\nabla F(p),\\qquad a\\neq0,\n\\]\nthì\n\\[\nT_q\\mathcal M\n=\n\\{v:\\nabla F(q)^\\top v=0\\}\n\\]\ncó cùng orientation với \\(T_p\\mathcal M\\), dù hai tangent space vẫn được gắn tại hai base point khác nhau.\nCác basis vector của tangent space cũng có thể thay đổi khi \\(p\\) thay đổi. Tuy nhiên basis không duy nhất: quay một orthonormal basis bên trong cùng tangent plane vẫn biểu diễn đúng cùng một tangent space."
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#hessian-liên-quan-như-thế-nào",
-    "href": "posts/2026-07-31-tangent-space/index.html#hessian-liên-quan-như-thế-nào",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "4 4. Hessian liên quan như thế nào?",
-    "text": "4 4. Hessian liên quan như thế nào?\nHessian là Jacobian của gradient:\n\\[\nH_F(p)=\\nabla^2F(p).\n\\]\nVới một displacement nhỏ \\(\\delta p\\),\n\\[\n\\nabla F(p+\\delta p)\n\\approx\n\\nabla F(p)+H_F(p)\\,\\delta p.\n\\]\nDo đó Hessian mô tả gradient thay đổi nhanh như thế nào khi ta di chuyển khỏi \\(p\\). Vì gradient quyết định normal direction nên Hessian gián tiếp mô tả tangent space xoay như thế nào.\nNếu \\(v\\in T_p\\mathcal M\\) là unit tangent vector, normal curvature của implicit hypersurface theo hướng \\(v\\) có dạng\n\\[\n\\kappa_n(v)\n=\n-\\frac{v^\\top H_F(p)v}{\\|\\nabla F(p)\\|},\n\\]\nvới dấu phụ thuộc vào quy ước chọn normal.\nChuỗi liên hệ là\n\\[\n\\boxed{\nH_F\n\\longrightarrow\n\\text{thay đổi của gradient}\n\\longrightarrow\n\\text{thay đổi của normal}\n\\longrightarrow\n\\text{xoay của tangent space}\n\\longrightarrow\n\\text{curvature}.\n}\n\\]\n\n\n\n\n\n\nHessian không phải Riemann curvature\n\n\n\nHessian của một scalar function mô tả biến thiên bậc hai của function đó. Riemann curvature tensor mô tả intrinsic curvature của một Riemannian manifold. Trong một số construction, Hessian được dùng để tạo metric hoặc xấp xỉ local geometry, nhưng hai khái niệm không đồng nhất."
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#liên-hệ-với-riemannian-geometry",
-    "href": "posts/2026-07-31-tangent-space/index.html#liên-hệ-với-riemannian-geometry",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "5 5. Liên hệ với Riemannian geometry",
-    "text": "5 5. Liên hệ với Riemannian geometry\nMột smooth manifold chỉ cung cấp tangent space \\(T_p\\mathcal M\\) tại mỗi điểm. Để đo độ dài và góc của tangent vectors, ta cần một inner product thay đổi trơn theo \\(p\\):\n\\[\ng_p:T_p\\mathcal M\\times T_p\\mathcal M\\rightarrow\\mathbb R.\n\\]\nCặp\n\\[\n(\\mathcal M,g)\n\\]\nđược gọi là một Riemannian manifold.\nTrong tọa độ địa phương, metric được biểu diễn bằng ma trận dương xác định \\(G(p)\\):\n\\[\n\\|v\\|_{g,p}^2=v^\\top G(p)v,\n\\qquad\n\\langle u,v\\rangle_{g,p}=u^\\top G(p)v.\n\\]\nDo tangent spaces tại các điểm khác nhau là các vector spaces khác nhau, không thể trừ trực tiếp \\(v_p\\in T_p\\mathcal M\\) với \\(v_q\\in T_q\\mathcal M\\). Riemannian geometry cung cấp thêm các công cụ như:\n\nconnection và covariant derivative;\nparallel transport để so sánh vectors ở các điểm khác nhau;\ngeodesics;\nintrinsic curvature;\nRiemannian volume."
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#minh-họa-3d-tương-tác-điểm-gradient-tangent-plane-và-basis",
-    "href": "posts/2026-07-31-tangent-space/index.html#minh-họa-3d-tương-tác-điểm-gradient-tangent-plane-và-basis",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "6 6. Minh họa 3D tương tác: điểm, gradient, tangent plane và basis",
-    "text": "6 6. Minh họa 3D tương tác: điểm, gradient, tangent plane và basis\nTrong minh họa dưới đây, manifold là unit sphere\n\\[\nF(x,y,z)=x^2+y^2+z^2-1=0.\n\\]\nGradient tại \\(p=(x,y,z)\\) là\n\\[\n\\nabla F(p)=2p.\n\\]\nVì vậy normal đổi hướng khi \\(p\\) di chuyển quanh sphere, kéo theo tangent plane cũng xoay. Dùng nút Play hoặc slider để di chuyển \\(p\\) theo một đường trên sphere.\n\n\nCode\nimport numpy as np\nimport plotly.graph_objects as go\n\n# ---------- Surface ----------\nu = np.linspace(0, 2 * np.pi, 90)\nv = np.linspace(0, np.pi, 55)\nU, V = np.meshgrid(u, v)\nX = np.cos(U) * np.sin(V)\nY = np.sin(U) * np.sin(V)\nZ = np.cos(V)\n\nsurface = go.Surface(\n    x=X, y=Y, z=Z,\n    opacity=0.46,\n    showscale=False,\n    colorscale=\"Blues\",\n    name=\"Manifold M\"\n)\n\n\ndef tangent_basis_on_sphere(p):\n    \"\"\"Return unit normal n and an orthonormal basis e1,e2 of T_p S^2.\"\"\"\n    p = np.asarray(p, dtype=float)\n    n = p / np.linalg.norm(p)\n\n    # Pick a reference axis not parallel to n.\n    ref = np.array([0.0, 0.0, 1.0])\n    if abs(np.dot(n, ref)) &gt; 0.92:\n        ref = np.array([1.0, 0.0, 0.0])\n\n    e1 = np.cross(ref, n)\n    e1 /= np.linalg.norm(e1)\n    e2 = np.cross(n, e1)\n    e2 /= np.linalg.norm(e2)\n    return n, e1, e2\n\n\ndef line_trace(p, direction, scale, name, color, width=7):\n    p = np.asarray(p)\n    q = p + scale * np.asarray(direction)\n    return go.Scatter3d(\n        x=[p[0], q[0]], y=[p[1], q[1]], z=[p[2], q[2]],\n        mode=\"lines+markers\",\n        line=dict(color=color, width=width),\n        marker=dict(size=[4, 3], color=color),\n        name=name,\n        hovertemplate=name + \"&lt;extra&gt;&lt;/extra&gt;\"\n    )\n\n\ndef tangent_patch(p, e1, e2, half_width=0.34):\n    a = np.linspace(-half_width, half_width, 9)\n    b = np.linspace(-half_width, half_width, 9)\n    A, B = np.meshgrid(a, b)\n    P = (\n        np.asarray(p)[None, None, :]\n        + A[..., None] * e1[None, None, :]\n        + B[..., None] * e2[None, None, :]\n    )\n    return go.Surface(\n        x=P[:, :, 0], y=P[:, :, 1], z=P[:, :, 2],\n        opacity=0.60,\n        showscale=False,\n        colorscale=[[0, \"orange\"], [1, \"orange\"]],\n        name=\"Tangent plane\",\n        hoverinfo=\"skip\"\n    )\n\n\ndef point_trace(p):\n    return go.Scatter3d(\n        x=[p[0]], y=[p[1]], z=[p[2]],\n        mode=\"markers+text\",\n        marker=dict(size=7, color=\"black\"),\n        text=[\"p\"], textposition=\"top center\",\n        name=\"Base point p\",\n        hovertemplate=(\n            \"p=(%{x:.3f}, %{y:.3f}, %{z:.3f})\"\n            \"&lt;extra&gt;&lt;/extra&gt;\"\n        )\n    )\n\n\n# A closed path that avoids the poles, making the tangent basis visually stable.\nt_values = np.linspace(0, 2 * np.pi, 49)\npath = np.column_stack([\n    np.cos(t_values) * np.cos(0.35 * np.sin(t_values)),\n    np.sin(t_values) * np.cos(0.35 * np.sin(t_values)),\n    np.sin(0.35 * np.sin(t_values))\n])\n\npath_trace = go.Scatter3d(\n    x=path[:, 0], y=path[:, 1], z=path[:, 2],\n    mode=\"lines\",\n    line=dict(color=\"black\", width=3, dash=\"dash\"),\n    name=\"Path of p\",\n    hoverinfo=\"skip\"\n)\n\n\ndef local_geometry_traces(p):\n    n, e1, e2 = tangent_basis_on_sphere(p)\n    grad = 2.0 * np.asarray(p)  # grad F(p)\n    return [\n        tangent_patch(p, e1, e2),\n        point_trace(p),\n        line_trace(p, grad / np.linalg.norm(grad), 0.52,\n                   \"Gradient / normal\", \"crimson\"),\n        line_trace(p, e1, 0.42, \"Tangent basis e1\", \"green\"),\n        line_trace(p, e2, 0.42, \"Tangent basis e2\", \"purple\"),\n    ]\n\ninitial = local_geometry_traces(path[0])\nfig = go.Figure(data=[surface, path_trace] + initial)\n\nframes = []\nfor i, p in enumerate(path):\n    frames.append(\n        go.Frame(\n            name=str(i),\n            data=local_geometry_traces(p),\n            traces=[2, 3, 4, 5, 6],\n            layout=go.Layout(\n                title=(\n                    \"Tangent space thay đổi theo p — \"\n                    f\"frame {i + 1}/{len(path)}\"\n                )\n            )\n        )\n    )\nfig.frames = frames\n\nsteps = [\n    dict(\n        method=\"animate\",\n        args=[\n            [str(i)],\n            dict(\n                mode=\"immediate\",\n                frame=dict(duration=0, redraw=True),\n                transition=dict(duration=0)\n            )\n        ],\n        label=str(i)\n    )\n    for i in range(len(path))\n]\n\nfig.update_layout(\n    title=\"Tangent space thay đổi theo base point p\",\n    width=900,\n    height=700,\n    scene=dict(\n        xaxis_title=\"x\",\n        yaxis_title=\"y\",\n        zaxis_title=\"z\",\n        aspectmode=\"data\",\n        xaxis=dict(range=[-1.5, 1.5]),\n        yaxis=dict(range=[-1.5, 1.5]),\n        zaxis=dict(range=[-1.5, 1.5]),\n        camera=dict(eye=dict(x=1.45, y=1.45, z=1.15))\n    ),\n    sliders=[dict(\n        active=0,\n        currentvalue=dict(prefix=\"Vị trí p: \"),\n        pad=dict(t=40),\n        steps=steps\n    )],\n    updatemenus=[dict(\n        type=\"buttons\",\n        direction=\"left\",\n        x=0.02,\n        y=1.08,\n        showactive=False,\n        buttons=[\n            dict(\n                label=\"▶ Play\",\n                method=\"animate\",\n                args=[\n                    None,\n                    dict(\n                        frame=dict(duration=180, redraw=True),\n                        transition=dict(duration=0),\n                        fromcurrent=True,\n                        mode=\"immediate\"\n                    )\n                ]\n            ),\n            dict(\n                label=\"⏸ Pause\",\n                method=\"animate\",\n                args=[\n                    [None],\n                    dict(\n                        frame=dict(duration=0, redraw=False),\n                        transition=dict(duration=0),\n                        mode=\"immediate\"\n                    )\n                ]\n            )\n        ]\n    )],\n    legend=dict(x=0.73, y=0.98)\n)\n\nfig.show()\n\n\n                            \n                                            \n\n\n\n6.1 Cách đọc hình\n\nĐiểm đen: base point \\(p\\).\nVector đỏ: gradient \\(\\nabla F(p)\\), đồng thời là normal direction.\nMặt phẳng cam: affine tangent plane \\(p+T_p\\mathcal M\\) dùng để minh họa.\nVector xanh và tím: một orthonormal basis được chọn cho \\(T_p\\mathcal M\\).\nKhi \\(p\\) di chuyển, normal quay và tangent plane cũng quay.\nHai basis vectors thay đổi theo cách code lựa chọn basis; một lựa chọn basis khác vẫn có thể biểu diễn cùng tangent plane.\n\n\n\n\n\n\n\nTangent space và tangent plane\n\n\n\n\\(T_p\\mathcal M\\) là một vector space nên về mặt đại số nó có origin tại vector \\(0\\). Trong hình, ta dịch nó đến \\(p\\) để dễ nhìn. Đối tượng màu cam thực chất là affine tangent plane\n\\[\np+T_p\\mathcal M.\n\\]"
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#minh-họa-hessian-bằng-local-taylor-approximation",
-    "href": "posts/2026-07-31-tangent-space/index.html#minh-họa-hessian-bằng-local-taylor-approximation",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "7 7. Minh họa Hessian bằng local Taylor approximation",
-    "text": "7 7. Minh họa Hessian bằng local Taylor approximation\nTrên sphere,\n\\[\nF(x,y,z)=x^2+y^2+z^2-1,\n\\qquad\nH_F=2I.\n\\]\nHessian không đổi, nhưng \\(H_F\\,\\delta p=2\\delta p\\) làm gradient thay đổi theo displacement. Vì \\(\\nabla F(p)=2p\\), khi \\(p\\) quay quanh sphere thì gradient quay cùng \\(p\\).\nVới một tangent displacement nhỏ \\(v\\in T_p\\mathcal M\\),\n\\[\nF(p+\\varepsilon v)\n=\nF(p)\n+\n\\varepsilon\\nabla F(p)^\\top v\n+\n\\frac{\\varepsilon^2}{2}v^\\top H_F(p)v\n+O(\\varepsilon^3).\n\\]\nVì \\(v\\) là tangent,\n\\[\n\\nabla F(p)^\\top v=0,\n\\]\nnên thay đổi bậc nhất biến mất. Tuy nhiên term bậc hai thường không bằng 0:\n\\[\nF(p+\\varepsilon v)-F(p)\n\\approx\n\\frac{\\varepsilon^2}{2}v^\\top H_F(p)v.\n\\]\nĐiều này giải thích tại sao đi theo một đường thẳng trong tangent plane chỉ bám manifold ở bậc nhất; sau một khoảng hữu hạn, đường thẳng rời khỏi surface do curvature."
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#tóm-tắt-những-điều-cần-nhớ",
-    "href": "posts/2026-07-31-tangent-space/index.html#tóm-tắt-những-điều-cần-nhớ",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "8 8. Tóm tắt những điều cần nhớ",
-    "text": "8 8. Tóm tắt những điều cần nhớ\n\nTangent vector là vận tốc của một curve nằm trên manifold.\nVới level set \\(F=c\\), tangent vectors thỏa \\(\\nabla F(p)^\\top v=0\\).\nGradient là normal; tangent space là orthogonal complement của gradient.\nKhi hướng gradient thay đổi theo \\(p\\), orientation của tangent space thay đổi.\nChỉ thay đổi độ dài gradient không nhất thiết làm orientation tangent space thay đổi.\nBasis của tangent space không duy nhất.\nHessian mô tả biến thiên của gradient và liên hệ với local curvature.\nRiemannian metric đặt một inner product trên mỗi tangent space để đo độ dài, góc và xây dựng geodesic.\nTangent directions không phải “các dimension nhìn function từ góc khác nhau”; chúng là các feasible local directions giữ ràng buộc không đổi ở bậc nhất."
-  },
-  {
-    "objectID": "posts/2026-07-31-tangent-space/index.html#câu-hỏi-mở-tiếp-theo",
-    "href": "posts/2026-07-31-tangent-space/index.html#câu-hỏi-mở-tiếp-theo",
-    "title": "Tangent space, Hessian và Riemannian geometry",
-    "section": "9 9. Câu hỏi mở tiếp theo",
-    "text": "9 9. Câu hỏi mở tiếp theo\n\nLàm thế nào estimate \\(T_p\\mathcal M\\) từ point cloud bằng local PCA/SVD?\nLàm thế nào lượng hóa uncertainty của tangent space?\nCó thể đặt một posterior distribution trên normal, metric hoặc curvature field không?\nLàm thế nào dùng uncertainty của local geometry để chọn điểm quan sát tiếp theo?"
-  },
-  {
-    "objectID": "posts/invariant-manifold-growth/index.html",
-    "href": "posts/invariant-manifold-growth/index.html",
-    "title": "Can a Manifold Emerge from Local Invariance? A Research Note",
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#motivation",
+    "href": "posts/shor-code-syndrome-extraction/index.html#motivation",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
     "section": "",
-    "text": "Modern machine learning assumes that high-dimensional observations often lie near a low-dimensional smooth manifold.\nThis idea, commonly known as the manifold hypothesis, has motivated a large family of dimensionality reduction algorithms such as PCA, Isomap, LLE, UMAP, diffusion maps and modern representation learning.\nMost existing approaches begin with the assumption that such a manifold already exists and attempt to estimate it.\nThis raises an interesting question.\n\nInstead of fitting a manifold, could a manifold emerge from a set of local invariant rules?\n\nThis note explores this question from a geometric viewpoint."
+    "text": "How can we detect an error in a quantum state without measuring the information we are trying to protect? In this tutorial, I explore Shor’s nine-qubit code through linear algebra, with a particular interest in the relationship between coding subspaces, indirect measurements, and statistical inference. We implement ideal syndrome extraction from scratch in NumPy before examining its ancilla-based realization.\nThis is an educational reproduction of established quantum error correction principles, not a claim of a novel protocol."
   },
   {
-    "objectID": "posts/invariant-manifold-growth/index.html#manifold-learning",
-    "href": "posts/invariant-manifold-growth/index.html#manifold-learning",
-    "title": "Can a Manifold Emerge from Local Invariance? A Research Note",
-    "section": "10.1 Manifold Learning",
-    "text": "10.1 Manifold Learning\n\nTenenbaum, de Silva & Langford (2000). A Global Geometric Framework for Nonlinear Dimensionality Reduction.\nRoweis & Saul (2000). Locally Linear Embedding.\nCoifman & Lafon (2006). Diffusion Maps.\nMcInnes, Healy & Melville (2018). UMAP.\n\nThese methods assume the existence of a manifold and estimate its geometry."
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#from-a-logical-qubit-to-a-coding-subspace",
+    "href": "posts/shor-code-syndrome-extraction/index.html#from-a-logical-qubit-to-a-coding-subspace",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "2 From a logical qubit to a coding subspace",
+    "text": "2 From a logical qubit to a coding subspace\nA pure logical qubit is represented by\n\\[|\\psi\\rangle=\\alpha|0\\rangle+\\beta|1\\rangle,\\qquad |\\alpha|^2+|\\beta|^2=1.\\]\nDefine the three-qubit states\n\\[|A\\rangle=\\frac{|000\\rangle+|111\\rangle}{\\sqrt2},\\qquad |B\\rangle=\\frac{|000\\rangle-|111\\rangle}{\\sqrt2}.\\]\nShor’s code uses the logical basis\n\\[|\\overline0\\rangle=|A\\rangle^{\\otimes3},\\qquad |\\overline1\\rangle=|B\\rangle^{\\otimes3}.\\]\nThe encoding is linear, not cloning:\n\\[V|\\psi\\rangle=\\alpha|\\overline0\\rangle+\\beta|\\overline1\\rangle,\\qquad V^\\dagger V=I_2.\\]\nThe code space is the two-dimensional image of \\(V\\) inside the 512-dimensional physical Hilbert space.\n\n\nCode\nimport numpy as np\nimport matplotlib.pyplot as plt\nfrom functools import reduce\nfrom itertools import combinations, product\n\nrng = np.random.default_rng(42)\nI = np.eye(2, dtype=complex)\nX = np.array([[0, 1], [1, 0]], dtype=complex)\nY = np.array([[0, -1j], [1j, 0]], dtype=complex)\nZ = np.diag([1, -1]).astype(complex)\nPAULI = dict(I=I, X=X, Y=Y, Z=Z)\n\n\ndef tensor(*objects):\n    return reduce(np.kron, objects)\n\nzero, one = I[:, 0], I[:, 1]\nA = (tensor(zero, zero, zero) + tensor(one, one, one)) / np.sqrt(2)\nB = (tensor(zero, zero, zero) - tensor(one, one, one)) / np.sqrt(2)\nV = np.column_stack([tensor(A, A, A), tensor(B, B, B)])\npsi = np.array([np.sqrt(0.3), np.exp(0.4j)*np.sqrt(0.7)])\npsi_L = V @ psi\nassert np.allclose(V.conj().T @ V, np.eye(2))\nprint('Encoding matrix:', V.shape)\nprint('Code dimension:', np.linalg.matrix_rank(V))\n\n\nEncoding matrix: (512, 2)\nCode dimension: 2\n\n\n\n\nCode\nidx = np.flatnonzero(np.abs(psi_L) &gt; 1e-12)\nplt.figure(figsize=(8, 3))\nplt.bar(range(len(idx)), np.abs(psi_L[idx])**2)\nplt.xticks(range(len(idx)), [format(i, '09b') for i in idx], rotation=45)\nplt.ylabel('Probability')\nplt.tight_layout()\nplt.show()\n\n\n\n\n\n\n\n\nFigure 1: Nonzero computational-basis probabilities of the encoded state."
   },
   {
-    "objectID": "posts/invariant-manifold-growth/index.html#density-ridge-estimation",
-    "href": "posts/invariant-manifold-growth/index.html#density-ridge-estimation",
-    "title": "Can a Manifold Emerge from Local Invariance? A Research Note",
-    "section": "10.2 Density Ridge Estimation",
-    "text": "10.2 Density Ridge Estimation\nGenovese et al. (2014)\nshowed that density ridges estimated from kernel density estimation can consistently recover hidden manifolds under suitable assumptions.\nMore recently,\nQiao & Polonik (2025)\ndeveloped ridge estimation algorithms with convergence guarantees.\nThese methods infer geometric structures from density rather than invariant constraints."
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#stabilizers-and-syndrome-subspaces",
+    "href": "posts/shor-code-syndrome-extraction/index.html#stabilizers-and-syndrome-subspaces",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "3 Stabilizers and syndrome subspaces",
+    "text": "3 Stabilizers and syndrome subspaces\nThe eight independent commuting generators are\n\\[\\begin{aligned}\nS_1&=Z_1Z_2,& S_2&=Z_2Z_3,\\\\\nS_3&=Z_4Z_5,& S_4&=Z_5Z_6,\\\\\nS_5&=Z_7Z_8,& S_6&=Z_8Z_9,\\\\\nS_7&=X_1X_2X_3X_4X_5X_6,\\\\\nS_8&=X_4X_5X_6X_7X_8X_9.\n\\end{aligned}\\]\nThe code space is their common \\(+1\\) eigenspace:\n\\[\\mathcal C=\\bigcap_{i=1}^8\\ker(S_i-I).\\]\nWe use qubit 1 as the leftmost tensor factor throughout. To avoid repeatedly constructing dense 512-by-512 matrices, the following helper applies a Pauli string directly to a statevector using tensor axes.\n\n\nCode\nwords = ['ZZIIIIIII', 'IZZIIIIII', 'IIIZZIIII', 'IIIIZZIII',\n         'IIIIIIZZI', 'IIIIIIIZZ', 'XXXXXXIII', 'IIIXXXXXX']\n\n\ndef apply_pauli(word, state):\n    result = state.reshape((2,) * len(word))\n    for axis, op in enumerate(word):\n        if op != 'I':\n            result = np.moveaxis(result, axis, 0)\n            shape = result.shape\n            result = (PAULI[op] @ result.reshape(2, -1)).reshape(shape)\n            result = np.moveaxis(result, 0, axis)\n    return result.reshape(-1)\n\n\ndef error_word(op, qubit):\n    return 'I'*(qubit-1) + op + 'I'*(9-qubit)\n\n\nfor w in words:\n    for v in V.T:\n        assert np.allclose(apply_pauli(w, v), v)\nprint('Both logical basis states satisfy all eight checks.')\n\n\nBoth logical basis states satisfy all eight checks."
   },
   {
-    "objectID": "posts/invariant-manifold-growth/index.html#invariant-representation-learning",
-    "href": "posts/invariant-manifold-growth/index.html#invariant-representation-learning",
-    "title": "Can a Manifold Emerge from Local Invariance? A Research Note",
-    "section": "10.3 Invariant Representation Learning",
-    "text": "10.3 Invariant Representation Learning\nRecent work has also explored learning latent representations that preserve invariance under data augmentation.\nFor example,\nWang (2022)\nproposed Augmentation Invariant Manifold Learning.\nThe emphasis, however,\nis on learning invariant embeddings rather than growing manifolds from local acceptance rules."
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#inject-an-error",
+    "href": "posts/shor-code-syndrome-extraction/index.html#inject-an-error",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "4 Inject an error",
+    "text": "4 Inject an error\nFor a bit flip on qubit 5, \\(E=X_5\\), the third and fourth stabilizers anticommute with the error, while the others commute. Therefore the syndrome is \\((+1,+1,-1,-1,+1,+1,+1,+1)\\).\n\n\nCode\nerror = error_word('X', 5)\npsi_E = apply_pauli(error, psi_L)\nprint('Stabilizer expectations:')\nprint([round(np.vdot(psi_E, apply_pauli(w, psi_E)).real, 8) for w in words])\n\n\nStabilizer expectations:\n[np.float64(1.0), np.float64(1.0), np.float64(-1.0), np.float64(-1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0), np.float64(1.0)]\n\n\nAn expectation value is not generally a measurement outcome. We next simulate the actual projective measurement."
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#ideal-projective-syndrome-extraction",
+    "href": "posts/shor-code-syndrome-extraction/index.html#ideal-projective-syndrome-extraction",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "5 Ideal projective syndrome extraction",
+    "text": "5 Ideal projective syndrome extraction\nFor each stabilizer, the outcome \\(s\\in\\{-1,+1\\}\\) has projector\n\\[P_s=\\frac{I+sS}{2},\\qquad p(s)=\\|P_s|\\psi\\rangle\\|^2.\\]\nAfter sampling the outcome, the conditional data state becomes\n\\[|\\psi'\\rangle=\\frac{P_s|\\psi\\rangle}{\\sqrt{p(s)}}.\\]\n\n\nCode\ndef measure_stabilizer(state, word):\n    transformed = apply_pauli(word, state)\n    branches = [(state + transformed)/2, (state - transformed)/2]\n    probs = np.array([np.vdot(b, b).real for b in branches])\n    bit = rng.choice(2, p=probs/probs.sum())\n    return 1-2*bit, branches[bit]/np.sqrt(probs[bit])\n\n\ndef extract_syndrome(state, measurement=measure_stabilizer):\n    outcomes = []\n    for word in words:\n        s, state = measurement(state, word)\n        outcomes.append(s)\n    return tuple(outcomes), state\n\n\ndef bits(syndrome):\n    return ''.join(str((1-s)//2) for s in syndrome)\n\n\nsyndrome, measured = extract_syndrome(psi_E)\nprint('Syndrome:', syndrome)\nprint('Binary syndrome:', bits(syndrome))\nassert bits(syndrome) == '00110000'\n\n\nSyndrome: (1, 1, -1, -1, 1, 1, 1, 1)\nBinary syndrome: 00110000"
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#decode-and-recover",
+    "href": "posts/shor-code-syndrome-extraction/index.html#decode-and-recover",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "6 Decode and recover",
+    "text": "6 Decode and recover\nFor Pauli errors, commutation determines the syndrome independently of the logical amplitudes. We construct a lookup table without using the unknown logical state.\n\n\nCode\ndef pauli_syndrome(error):\n    return tuple((-1)**sum(a != 'I' and b != 'I' and a != b\n                          for a, b in zip(check, error))\n                 for check in words)\n\n\nsingle_errors = ['I'*9] + [error_word(op, q)\n                             for op in 'XYZ' for q in range(1, 10)]\ndecoder = {}\nfor e in single_errors:\n    decoder.setdefault(pauli_syndrome(e), e)\n\nrecovery = decoder[syndrome]\nrecovered = apply_pauli(recovery, measured)\n\n\ndef fidelity(a, b):\n    return abs(np.vdot(a, b))**2\n\nprint('Distinct syndromes:', len(decoder))\nprint('Recovery:', recovery)\nprint('Fidelity:', fidelity(psi_L, recovered))\nprint('Decoded logical vector:', V.conj().T @ recovered)\nassert len(decoder) == 22\nassert np.isclose(fidelity(psi_L, recovered), 1)\n\n\nDistinct syndromes: 22\nRecovery: IIIIXIIII\nFidelity: 0.9999999999999996\nDecoded logical vector: [0.54772256+0.j         0.77061492+0.32581076j]\n\n\nThere are 28 identity/single-qubit Pauli operators but only 22 distinct syndromes. Shor’s code is degenerate: for instance, \\(Z_4Z_5=S_3\\) acts as identity on the code, so \\(Z_4\\) and \\(Z_5\\) have equivalent effects on encoded information.\n\n\nCode\nfor q in [4, 5, 6]:\n    print(f'Z{q}:', bits(pauli_syndrome(error_word('Z', q))))\n\n\nZ4: 00000011\nZ5: 00000011\nZ6: 00000011"
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#validate-all-single-qubit-pauli-errors",
+    "href": "posts/shor-code-syndrome-extraction/index.html#validate-all-single-qubit-pauli-errors",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "7 Validate all single-qubit Pauli errors",
+    "text": "7 Validate all single-qubit Pauli errors\nTesting one logical state is insufficient to establish correction for the entire code space. For each correctable error we verify that the combined recovery and error act as a common global phase on both logical basis vectors, with no leakage.\n\n\nCode\nfor e in single_errors:\n    r = decoder[pauli_syndrome(e)]\n    RV = np.column_stack([apply_pauli(r, apply_pauli(e, v)) for v in V.T])\n    logical_action = V.conj().T @ RV\n    phase = np.trace(logical_action)/2\n    assert np.isclose(abs(phase), 1)\n    assert np.allclose(RV, phase*V)\nprint('All 28 identity/single-Pauli cases verified on the full code space.')\n\n\nAll 28 identity/single-Pauli cases verified on the full code space.\n\n\nBy linearity this also supports correction of arbitrary single-qubit errors in the ideal setting."
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#a-subspace-perspective",
+    "href": "posts/shor-code-syndrome-extraction/index.html#a-subspace-perspective",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "8 A subspace perspective",
+    "text": "8 A subspace perspective\nThe orthogonal projector onto the code is \\(P_{\\mathcal C}=VV^\\dagger\\). We can compute its weight without explicitly materializing the projector:\n\\[w_{\\mathcal C}(\\psi)=\\|V^\\dagger|\\psi\\rangle\\|^2.\\]\n\n\nCode\ndef code_weight(state):\n    return np.linalg.norm(V.conj().T @ state)**2\n\n\n\n\nCode\nweights = [code_weight(v) for v in [psi_L, psi_E, recovered]]\nplt.bar(['Encoded', 'After X5', 'Recovered'], weights)\nplt.ylabel('Code-space weight')\nplt.ylim(0, 1.1)\nplt.show()\n\n\n\n\n\n\n\n\nFigure 2: Code-space weight before noise, after a detectable error, and after recovery.\n\n\n\n\n\nThis resembles subspace modelling in high-dimensional statistics, but quantum recovery is not simply projection back onto a signal subspace. In fact, projecting an orthogonal error state directly onto the code gives zero. Recovery must map the appropriate syndrome subspace back to the code while preserving the logical amplitudes.\nWith eight independent stabilizers, the Hilbert space decomposes into 256 orthogonal joint eigenspaces of dimension two:\n\\[\\mathcal H=\\bigoplus_{s\\in\\{-1,+1\\}^8}\\mathcal C_s,\\qquad P_s=\\prod_{i=1}^8\\frac{I+s_iS_i}{2}.\\]"
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#ancilla-based-syndrome-extraction",
+    "href": "posts/shor-code-syndrome-extraction/index.html#ancilla-based-syndrome-extraction",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "9 Ancilla-based syndrome extraction",
+    "text": "9 Ancilla-based syndrome extraction\nOn hardware, one cannot directly inspect a statevector. An ideal measurement of a Pauli stabilizer can instead use an ancilla prepared in \\(|+\\rangle\\), a controlled-stabilizer operation, a Hadamard gate, and a computational-basis measurement of the ancilla. The controlled stabilizer can be decomposed into controlled single-qubit Pauli gates.\nBefore measuring the ancilla, the joint state is\n\\[|0\\rangle_a\\frac{(I+S)|\\psi\\rangle}{2}+|1\\rangle_a\\frac{(I-S)|\\psi\\rangle}{2}.\\]\n\n\nCode\ndef ancilla_measurement(state, word):\n    plus = np.array([1, 1])/np.sqrt(2)\n    joint = np.kron(plus, state).reshape(2, -1)\n    joint[1] = apply_pauli(word, joint[1])\n    H = np.array([[1, 1], [1, -1]])/np.sqrt(2)\n    joint = H @ joint\n    probs = np.sum(abs(joint)**2, axis=1)\n    bit = rng.choice(2, p=probs/probs.sum())\n    return 1-2*bit, joint[bit]/np.sqrt(probs[bit])\n\ns_anc, post_anc = extract_syndrome(psi_E, ancilla_measurement)\nassert s_anc == syndrome\nassert np.isclose(fidelity(post_anc, measured), 1)\nprint('Ancilla syndrome:', bits(s_anc))\n\n\nAncilla syndrome: 00110000\n\n\nThis is an ideal ancilla simulation, not a fault-tolerant gate-level implementation. It omits preparation, gate, readout and reset faults."
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#why-zero-syndrome-does-not-guarantee-success",
+    "href": "posts/shor-code-syndrome-extraction/index.html#why-zero-syndrome-does-not-guarantee-success",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "10 Why zero syndrome does not guarantee success",
+    "text": "10 Why zero syndrome does not guarantee success\nThe weight-three operator \\(X_1X_2X_3\\) acts as logical \\(Z\\) in our encoding convention. It commutes with every stabilizer but changes the relative phase of the encoded qubit.\n\n\nCode\nlogical_error = 'XXXIIIIII'\nbad = apply_pauli(logical_error, psi_L)\ns_bad, _ = extract_syndrome(bad)\nprint('Syndrome:', bits(s_bad))\nprint('Code weight:', code_weight(bad))\nprint('Fidelity:', fidelity(psi_L, bad))\nassert bits(s_bad) == '00000000'\nassert np.isclose(code_weight(bad), 1)\nassert np.isclose(fidelity(psi_L, bad), 0.16)\n\n\nSyndrome: 00000000\nCode weight: 0.9999999999999989\nFidelity: 0.15999999999999992\n\n\nThe state remains in the code but the logical information is corrupted. This illustrates the distinction between a physical error, a detectable error and a logical error."
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#a-statistical-inference-perspective",
+    "href": "posts/shor-code-syndrome-extraction/index.html#a-statistical-inference-perspective",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "11 A statistical inference perspective",
+    "text": "11 A statistical inference perspective\nA decoder observes a syndrome rather than the underlying physical error. Under a stochastic Pauli noise model, errors with identical syndrome may belong to different logical equivalence classes. The inference target is therefore the most probable logical class, not necessarily the most probable individual physical error:\n\\[\\widehat L(s)=\\arg\\max_L P(L\\mid s).\\]\nA natural next experiment is to compare decoding under homogeneous, heterogeneous and correlated noise, evaluating logical failure probabilities and their uncertainty. Such experiments would extend this tutorial toward hardware-aware QEC. No noisy-hardware performance or research novelty is claimed here."
+  },
+  {
+    "objectID": "posts/shor-code-syndrome-extraction/index.html#references",
+    "href": "posts/shor-code-syndrome-extraction/index.html#references",
+    "title": "Quantum Error Correction from First Principles: Shor’s Nine-Qubit Code",
+    "section": "12 References",
+    "text": "12 References\n\nDaniel Gottesman, An Introduction to Quantum Error Correction and Fault-Tolerant Quantum Computation, 2009.\nPeter W. Shor, Scheme for reducing decoherence in quantum computer memory, 1995."
   },
   {
     "objectID": "projects/bayesian-geometry.html",
