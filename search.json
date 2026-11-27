@@ -51,65 +51,9 @@
   {
     "objectID": "index.html",
     "href": "index.html",
-    "title": "",
+    "title": "In search ofhidden structure.",
     "section": "",
-    "text": "Code"
-  },
-  {
-    "objectID": "index.html#from-observations-to-reliable-inference",
-    "href": "index.html#from-observations-to-reliable-inference",
-    "title": "",
-    "section": "From observations to reliable inference",
-    "text": "From observations to reliable inference\n\nData are not merely points in a coordinate system. They may concentrate near a lower-dimensional structure whose local geometry determines what changes are meaningful, what uncertainty means, and how an inference algorithm should move."
-  },
-  {
-    "objectID": "index.html#move-the-point.-watch-the-tangent-space-rotate.",
-    "href": "index.html#move-the-point.-watch-the-tangent-space-rotate.",
-    "title": "",
-    "section": "Move the point. Watch the tangent space rotate.",
-    "text": "Move the point. Watch the tangent space rotate.\n\nFor a surface \\(z=f(x,y)\\), define the level set \\(F(x,y,z)=z-f(x,y)=0\\). At \\(p\\), the gradient \\(\\nabla F(p)\\) is normal to the surface. A vector \\(v\\) is tangent precisely when\n\\[\n\\nabla F(p)^\\top v=0,\n\\qquad v\\in T_pM.\n\\]"
-  },
-  {
-    "objectID": "index.html#the-hessian-describes-how-neighboring-tangent-spaces-change",
-    "href": "index.html#the-hessian-describes-how-neighboring-tangent-spaces-change",
-    "title": "",
-    "section": "The Hessian describes how neighboring tangent spaces change",
-    "text": "The Hessian describes how neighboring tangent spaces change\n\nThe gradient gives the local normal. The Hessian describes how the gradient changes as the point moves:\n\\[\n\\nabla F(p+\\delta)\n\\approx\n\\nabla F(p)+\\nabla^2F(p)\\,\\delta.\n\\]\nAfter normalizing the gradient, this change rotates the normal field and therefore changes the orientation of neighboring tangent spaces."
-  },
-  {
-    "objectID": "index.html#a-metric-defines-what-counts-as-a-meaningful-change",
-    "href": "index.html#a-metric-defines-what-counts-as-a-meaningful-change",
-    "title": "",
-    "section": "A metric defines what counts as a meaningful change",
-    "text": "A metric defines what counts as a meaningful change\n\nA Riemannian metric \\(G(\\theta)\\) assigns a local squared length\n\\[\nds^2=d\\theta^\\top G(\\theta)d\\theta.\n\\]\nIn a statistical model, this length can quantify how strongly the probability distribution changes when its parameters move."
-  },
-  {
-    "objectID": "index.html#questions-that-guide-my-work",
-    "href": "index.html#questions-that-guide-my-work",
-    "title": "",
-    "section": "Questions that guide my work",
-    "text": "Questions that guide my work"
-  },
-  {
-    "objectID": "index.html#a-unified-statistical-perspective",
-    "href": "index.html#a-unified-statistical-perspective",
-    "title": "",
-    "section": "A unified statistical perspective",
-    "text": "A unified statistical perspective"
-  },
-  {
-    "objectID": "index.html#from-applied-statistics-toward-geometric-inference",
-    "href": "index.html#from-applied-statistics-toward-geometric-inference",
-    "title": "",
-    "section": "From applied statistics toward geometric inference",
-    "text": "From applied statistics toward geometric inference"
-  },
-  {
-    "objectID": "index.html#reproduce-the-tangent-space-interaction-in-matlab",
-    "href": "index.html#reproduce-the-tangent-space-interaction-in-matlab",
-    "title": "",
-    "section": "Reproduce the tangent-space interaction in MATLAB",
-    "text": "Reproduce the tangent-space interaction in MATLAB\n\nThe browser interaction is the primary homepage demonstration. The full MATLAB implementation is provided separately so that the homepage remains focused and easy to read."
+    "text": "In search ofhidden structure.\n  Follow my learning journey, trace my path, and witness my growth.\n  I enjoy observing and making questions to discovery the meaning behind what I see.Even chaos can conceal hidden patterns, and even seemingly perfect cycles may contain subtle imperfections. I find joy in tracing the clues they leave behind, connecting the dots, and eventually seeing the bigger picture.Perhaps that is what draws me to mathematics: the pleasure of discovering order within complexity and finding connections between things that once seemed unrelated.\n\n\nWhat’s on my mind right now?Pause motion\n\nHIGH-DIMENSIONAL GEOMETRYBeyond what I can seeA four-dimensional cube rotates in two coordinate planes and is projected into two dimensions.Rₓw(t) · Rᵧz(t) · projection ℝ⁴ → ℝ²What hidden structure becomes visible when I change my perspective?\nRIEMANNIAN GEOMETRYNot every shortest path is straightA moving point follows the great-circle geodesic between two fixed points on a unit sphere.d(A,B) = arccos(A · B) Surface arc · Ambient chordDistance depends on the geometry in which I choose to travel.\nDIFFERENTIAL GEOMETRYA local memory of changeA point travels across a Gaussian surface. Tangents, normal, Jacobian, Hessian and curvature update at its location.I think of derivatives as local memory: a metaphor for sensitivity and how it changes.\nNUMBER THEORY · PERSONAL REFLECTIONThe sacred linePrime numbers do not seem to follow a simple rule in ordinary real-space intuition, yet the nontrivial zeta zeros appear to align on the critical line.ζ(s) = 0 ⇒ Re(s) = ½   (Riemann hypothesis, nontrivial zeros only)I believe primes do have a rule — perhaps one that belongs to a higher-dimensional structure. To find it, we may need to look beyond what we already see, what we already believe, and even beyond the familiar geometry of human intuition — much like accepting that imaginary numbers exist.\nQUANTUM INFORMATIONIt’s not the spoon that bends“It’s not the spoon that bends. It’s only yourself.” For me, the Bloch sphere is a reminder that we often see only what we are prepared to see.|ψ⟩ = cos(θ/2)|0⟩ + eⁱᵠ sin(θ/2)|1⟩Polar angle θ  Animate phase φPhase φ P(0) P(1) Sometimes the limitation is not in reality, but in the frame through which I choose to observe it.\nNONLINEAR DYNAMICSThree bodies, one impossible forecastThe three-body problem asks how three masses move under their mutual gravitational attraction. There is no general closed-form solution, and long-term motion can become extraordinarily hard to predict.Figure eightPerturb initial velocityThe laws are deterministic, yet the movement can still escape simple prediction.\nMATHEMATICS · PHILOSOPHY · RELIGIONConnecting the dotsA personal constellation of mathematical ideas and philosophical questions.\nGödel’s incompleteness↔Limits of formal knowledgeFundamental theorem of calculus↔Change and impermanenceGauss–Bonnet theorem↔Local and whole · interdependenceBayes’ theorem↔Belief, evidence and uncertaintyEuclid’s theorem on primes↔Infinity and transcendenceThese connections are personal reflections, not proofs of philosophical or religious claims.\n\n←→\n\nLearning notes ↗Research projects ↗Mathematical playground ↗"
   },
   {
     "objectID": "about.html",
